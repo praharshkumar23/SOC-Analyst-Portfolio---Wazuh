@@ -241,7 +241,7 @@ Projects 01–11 were tested in controlled personal lab environments for educati
 <div align="center">
 
 **Praharsh Kumar**  
-[GitHub Profile](https://github.com/praharshkumar23) · [SOC Analyst Portfolio](https://github.com/praharshkumar23/SOC-Analyst-Portfolio)
+[GitHub Profile](https://github.com/praharshkumar23) · [Praharsh SOC Portfolio](https://github.com/praharshkumar23/Praharsh-Kumar-Yadav-)
 
 *SOC Operations · SIEM · Threat Detection · Incident Response · Windows Security · Active Directory / IAM*
 
