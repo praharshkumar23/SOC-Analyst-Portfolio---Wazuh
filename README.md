@@ -6,12 +6,12 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=850&lines=SOC+Operations+%7C+SIEM+Monitoring;Threat+Detection+%7C+Incident+Response;Windows+Security+%7C+Active+Directory)](https://github.com/DenverCoder1/readme-typing-svg)
 
-[![Portfolio Projects](https://img.shields.io/badge/Portfolio-12_Projects-0A66C2?style=for-the-badge&logo=github)](https://github.com/praharshkumar23/SOC-Analyst-Portfolio)
+[![Portfolio Projects](https://img.shields.io/badge/Portfolio-12_Projects-0A66C2?style=for-the-badge&logo=github)](https://github.com/praharshkumar23/SOC-Analyst-Portfolio---Splunk)
 ![Wazuh](https://img.shields.io/badge/Wazuh-4.14.11-3B82F6?style=for-the-badge)
 ![Suricata](https://img.shields.io/badge/Suricata-7.0.3-EF4444?style=for-the-badge)
 ![Lab](https://img.shields.io/badge/Environment-Personal_Home_Lab-16A34A?style=for-the-badge)
 
-[GitHub Profile](https://github.com/praharshkumar23) · [Explore the 12 Projects](#project-directory)
+[Unified SOC Portfolio Hub](https://github.com/praharshkumar23/SOC-Analyst-Portfolio---Splunk) · [Splunk SIEM Projects](https://github.com/praharshkumar23/SOC-Analyst-Portfolio---Splunk#soc-project-library--splunk-siem-and-investigations) · [GitHub Profile](https://github.com/praharshkumar23) · [Explore the 12 Wazuh Projects](#project-directory)
 
 </div>
 
@@ -19,12 +19,14 @@
 
 ## 👋 About this portfolio
 
-This repository documents my hands-on SOC investigations and security tooling work: 11 controlled home-lab investigations and CloudLog, a separate offline log triage application.
+This Wazuh project collection is the endpoint, identity and network-monitoring area of my unified SOC Analyst portfolio. It documents 11 controlled home-lab investigations and CloudLog, an offline log triage application, and connects with my Splunk investigations, SOC playbooks, cloud-security work and AI security research.
 
-For the lab projects, I generate controlled security events, validate telemetry, review alerts, correlate evidence, and document investigation findings. For CloudLog, I built and tested a multi-format triage tool with explainable detections, event correlation, and optional analyst-configurable rules and IOC lists.
+For the Wazuh lab projects, I generate controlled security events, validate telemetry, review alerts, correlate evidence, and document investigation findings. CloudLog extends the same workflow with multi-format log parsing, explainable detections, event correlation, and optional analyst-configurable rules and IOC lists. The Splunk and Wazuh work uses a common evidence-first investigation method while retaining each platform's native rules, fields and query language.
 
 > [!IMPORTANT]
 > **Portfolio scope:** Projects 01–11 document controlled lab investigations and detection exercises; Project 12 documents CloudLog, a local-first security log triage tool. These are personal lab and software projects, not claims of production incident-response experience. CloudLog's GuardDuty validation used sample findings, not a live AWS deployment. Each lab project documents its own environment and evidence; IP addresses and network interfaces may differ between investigations as the virtual network configuration changed.
+
+> **Unified portfolio:** This repository is the Wazuh-focused project area of my [SOC Analyst Portfolio](https://github.com/praharshkumar23/SOC-Analyst-Portfolio---Splunk). Splunk dashboards and hunts, Wazuh endpoint investigations, CloudLog, SOC playbooks, cloud projects and AI security research are connected through one project catalogue and investigation workflow.
 
 ## 📌 Portfolio at a glance
 
