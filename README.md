@@ -6,12 +6,13 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=850&lines=SOC+Operations+%7C+SIEM+Monitoring;Threat+Detection+%7C+Incident+Response;Windows+Security+%7C+Active+Directory)](https://github.com/DenverCoder1/readme-typing-svg)
 
-[![Portfolio Projects](https://img.shields.io/badge/Portfolio-12_Projects-0A66C2?style=for-the-badge&logo=github)](https://github.com/praharshkumar23/SOC-Analyst-Portfolio---Splunk)
+[![Main Portfolio](https://img.shields.io/badge/Main_Portfolio-Praharsh_SOC-0A66C2?style=for-the-badge&logo=github)](https://github.com/praharshkumar23/Praharsh-Kumar-Yadav-)
+[![Splunk Lab](https://img.shields.io/badge/Splunk-SOC_Lab-000000?style=for-the-badge&logo=splunk&logoColor=white)](https://github.com/praharshkumar23/SOC-Analyst-Portfolio---Splunk)
 ![Wazuh](https://img.shields.io/badge/Wazuh-4.14.11-3B82F6?style=for-the-badge)
 ![Suricata](https://img.shields.io/badge/Suricata-7.0.3-EF4444?style=for-the-badge)
 ![Lab](https://img.shields.io/badge/Environment-Personal_Home_Lab-16A34A?style=for-the-badge)
 
-[Unified SOC Portfolio Hub](https://github.com/praharshkumar23/SOC-Analyst-Portfolio---Splunk) · [Splunk SIEM Projects](https://github.com/praharshkumar23/SOC-Analyst-Portfolio---Splunk#soc-project-library--splunk-siem-and-investigations) · [GitHub Profile](https://github.com/praharshkumar23) · [Explore the 12 Wazuh Projects](#project-directory)
+[Unified SOC Portfolio Hub](https://github.com/praharshkumar23/Praharsh-Kumar-Yadav-) · [Splunk SIEM Portfolio](https://github.com/praharshkumar23/SOC-Analyst-Portfolio---Splunk) · [GitHub Profile](https://github.com/praharshkumar23) · [Explore the 12 Wazuh Projects](#project-directory)
 
 </div>
 
@@ -27,6 +28,58 @@ For the Wazuh lab projects, I generate controlled security events, validate tele
 > **Portfolio scope:** Projects 01–11 document controlled lab investigations and detection exercises; Project 12 documents CloudLog, a local-first security log triage tool. These are personal lab and software projects, not claims of production incident-response experience. CloudLog's GuardDuty validation used sample findings, not a live AWS deployment. Each lab project documents its own environment and evidence; IP addresses and network interfaces may differ between investigations as the virtual network configuration changed.
 
 > **Unified portfolio:** This repository is the Wazuh-focused project area of my [SOC Analyst Portfolio](https://github.com/praharshkumar23/SOC-Analyst-Portfolio---Splunk). Splunk dashboards and hunts, Wazuh endpoint investigations, CloudLog, SOC playbooks, cloud projects and AI security research are connected through one project catalogue and investigation workflow.
+
+
+## Splunk SIEM portfolio
+
+My Splunk work is documented in a dedicated project repository:
+
+**[Open SOC Analyst Portfolio — Splunk](https://github.com/praharshkumar23/SOC-Analyst-Portfolio---Splunk)**
+
+This is the Splunk detection, search and investigation side of my SOC portfolio. It covers authentication, web, DNS, network, Windows, endpoint, email and cloud-security telemetry through dashboards, SPL searches, sample datasets, hunting queries and investigation documentation.
+
+| Included | What the Splunk lab contains |
+|---|---|
+| **21 dashboards** | Classic Simple XML dashboards covering SSH, web, DNS, FTP, SMTP, DHCP, tunnels, GuardDuty, Windows, firewall, Sysmon, Active Directory, PowerShell, VPN, endpoint activity, Microsoft 365, CloudTrail, Suricata, DLP, executive overview and ATT&CK coverage |
+| **19 synthetic datasets** | 107,700 sample records for controlled SIEM ingestion and investigation exercises |
+| **166 dashboard panel searches** | SPL searches used by dashboard panels and visualisations |
+| **33 saved searches** | 5 foundation searches and 28 additional feed-specific searches; packaged schedules are disabled by default |
+| **51 threat hunts** | Read-only SPL hunt queries organised by source and investigation question |
+| **7 investigation reports** | Incident scenarios with timelines, evidence indexes, analyst findings and documented limitations |
+| **10 response playbooks** | Tabletop guidance for triage, identity, endpoint, network, cloud, email and data-loss scenarios |
+| **Splunk app package** | Installable `.spl` app, source files, replay scripts and offline validation tests |
+
+### What I practise in Splunk
+
+- Writing SPL searches to filter, group, compare and investigate security events.
+- Validating indexes, sources, sourcetypes, timestamps and extracted fields before trusting a search result.
+- Reviewing authentication, DNS, HTTP, firewall, Windows, Sysmon and cloud-related telemetry.
+- Building dashboards that summarise event patterns and help an analyst pivot into supporting evidence.
+- Developing and reviewing saved searches, thresholds, detection logic and MITRE ATT&CK mappings.
+- Hunting for suspicious activity, checking benign explanations and documenting false-positive considerations.
+- Reconstructing event timelines and preparing incident reports and response recommendations.
+
+### Splunk project entry points
+
+| Area | Repository link |
+|---|---|
+| Main Splunk lab and dashboard overview | [Splunk SOC Lab README](https://github.com/praharshkumar23/SOC-Analyst-Portfolio---Splunk/tree/main/projects/splunk-soc-lab) |
+| Dashboard and project catalogue | [Project Catalogue](https://github.com/praharshkumar23/SOC-Analyst-Portfolio---Splunk/blob/main/docs/PROJECT-CATALOG.md) |
+| Detection searches | [Detection Rules](https://github.com/praharshkumar23/SOC-Analyst-Portfolio---Splunk/tree/main/projects/splunk-soc-lab/detections) |
+| Threat hunting | [Threat-Hunting Queries](https://github.com/praharshkumar23/SOC-Analyst-Portfolio---Splunk/tree/main/projects/splunk-soc-lab/threat-hunting) |
+| Investigation reports | [Incident Reports](https://github.com/praharshkumar23/SOC-Analyst-Portfolio---Splunk/tree/main/projects/splunk-soc-lab/incident-reports) |
+| Response guidance | [Playbooks](https://github.com/praharshkumar23/SOC-Analyst-Portfolio---Splunk/tree/main/projects/splunk-soc-lab/playbooks) |
+| App installation | [Splunk App Guide](https://github.com/praharshkumar23/SOC-Analyst-Portfolio---Splunk/blob/main/projects/splunk-soc-lab/splunk-app/README.md) |
+| Data ingestion | [Dataset and Ingestion Guide](https://github.com/praharshkumar23/SOC-Analyst-Portfolio---Splunk/blob/main/projects/splunk-soc-lab/data/README.md) |
+
+> **Validation and limitations:** The Splunk datasets are synthetic lab records. The repository's offline tests validate fixtures, dashboard XML, saved-search configuration, package contents, evidence references and replay logic. They do not prove live Splunk indexing, scheduled alert delivery, production detection performance or Splunk AppInspect certification. The live Splunk acceptance work is documented as pending in the lab test plan.
+
+### How I connect Splunk and Wazuh
+
+I use both platforms to practise the same SOC process: collect telemetry, validate parsing, investigate alerts, correlate related events, review false-positive possibilities, preserve evidence and document findings. The implementation remains platform-specific: SPL searches are not Wazuh rules, and Wazuh decoders and rule IDs are not Splunk field extractions or saved-search names.
+
+See the [Splunk–Wazuh investigation crosswalk](https://github.com/praharshkumar23/SOC-Analyst-Portfolio---Splunk/blob/main/docs/SPLUNK-WAZUH-CROSSWALK.md) for the comparison.
+
 
 ## 📌 Portfolio at a glance
 
