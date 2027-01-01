@@ -1,6 +1,6 @@
 <div align="center">
 
-# SOC Analyst Portfolio
+# SOC Analyst Portfolio---Wazuh
 
 ### Praharsh Kumar
 
